@@ -42,7 +42,7 @@ Use the Week 1 embeddings, and the Week 2 files `ground_truth_top10.npy` and `qu
 Put your notebook, the plot, the table and the write-up in `submissions/<your-github-username>/week3/`. Name the notebook `week3_<yourname>.ipynb`.
 
 ## Deadline
-[Week 3 due date]
+3rd Jan, 2027
 
 ## Midterm report
 Your midterm report covers Weeks 1–3 and is due [midterm date]. Put it in `submissions/<your-github-username>/midterm/` as `midterm_<yourname>.pdf`. See the midterm brief in the group presentation.
