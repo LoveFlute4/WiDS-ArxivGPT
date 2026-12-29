@@ -40,4 +40,4 @@ Use the same `arxiv_20k.csv` and embeddings from Week 1. Starter code is in `sta
 Put your notebook, `ground_truth_top10.npy`, `query_ids.npy` and the write-up in `submissions/<your-github-username>/week2/`. Name the notebook `week2_<yourname>.ipynb`.
 
 ## Deadline
-[Week 2 due date]
+27 December, 2026
